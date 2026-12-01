@@ -1,0 +1,38 @@
+===== STUDENT MARKS MANAGEMENT SYSTEM =====
+1. Add student
+2. View all students
+3. Search student
+4. Update subject marks
+5. Delete student
+6. Class statistics
+7. Exit
+
+SAMPLE: VIEW ALL STUDENTS
+Name               Roll No.          Total   Percentage    Grade
+-----------------------------------------------------------------
+Aarav Sharma       101                 451       90.20%      A+
+Diya Verma         102                 399       79.80%      B
+Kabir Singh        103                 341       68.20%      C
+
+SAMPLE: SEARCH STUDENT 101
+Name       : Aarav Sharma
+Roll No.   : 101
+English            :     88
+Mathematics        :     92
+Python              :     95
+Computer Science   :     90
+Statistics          :     86
+Total      : 451/500
+Percentage : 90.20%
+Grade      : A+
+
+SAMPLE CLASS STATISTICS
+Number of students: 3
+Class average: 79.40%
+Topper: Aarav Sharma (101)
+
+VALIDATION EXAMPLES
+Empty student name -> rejected.
+Duplicate roll number -> rejected.
+Marks below 0 or above 100 -> rejected.
+Invalid menu option -> displays an error and returns to menu.

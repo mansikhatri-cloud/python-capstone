@@ -1,0 +1,35 @@
+[
+    {
+        "name": "Aarav Sharma",
+        "roll_no": "101",
+        "marks": {
+            "English": 88,
+            "Mathematics": 92,
+            "Python": 95,
+            "Computer Science": 90,
+            "Statistics": 86
+        }
+    },
+    {
+        "name": "Diya Verma",
+        "roll_no": "102",
+        "marks": {
+            "English": 78,
+            "Mathematics": 84,
+            "Python": 81,
+            "Computer Science": 80,
+            "Statistics": 76
+        }
+    },
+    {
+        "name": "Kabir Singh",
+        "roll_no": "103",
+        "marks": {
+            "English": 65,
+            "Mathematics": 72,
+            "Python": 68,
+            "Computer Science": 70,
+            "Statistics": 66
+        }
+    }
+]
